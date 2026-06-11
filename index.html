@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Mohsin Ali — AI Developer & Machine Learning Engineer portfolio."/>
+  <title>Mohsin Ali | AI Developer & Machine Learning Engineer</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"     id="cursor-dot"></div>
+  <div class="cursor-outline" id="cursor-outline"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">Mohsin<span>.</span></a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="#home"     class="nav__link active-link">Home</a></li>
+          <li><a href="#about"    class="nav__link">About</a></li>
+          <li><a href="#works"    class="nav__link">Works</a></li>
+          <li><a href="#services" class="nav__link">My Services</a></li>
+          <li><a href="#skills"   class="nav__link">Skills</a></li>
+        </ul>
+        <i class="ri-close-line nav__close" id="nav-close"></i>
+      </div>
+
+      <div class="nav__actions">
+        <a href="#contact" class="btn btn--nav">Contact me</a>
+        <i class="ri-menu-4-line nav__toggle" id="nav-toggle"></i>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main">
+
+    <!-- ═══════════════ HOME ═══════════════ -->
+    <section class="home section" id="home">
+      <div class="home__container container">
+
+        <div class="home__text">
+          <p class="home__location"><i class="ri-map-pin-line"></i> Based in Pakistan</p>
+          <h1 class="home__title">AI Developer &<br><span id="typed"></span></h1>
+          <p class="home__desc">I build intelligent systems and applications that solve real-world problems, combining deep learning with modern web development.</p>
+        </div>
+
+
+
+      </div>
+
+      <!-- About mini — below hero -->
+      <div class="home__about container">
+        <div class="home__about-text">
+          <p>About Me: <span>AI Developer</span> who builds intelligent applications and <span>Full-Stack</span> solutions, passionate about machine learning, disciplined, and results-driven.</p>
+        </div>
+        <div class="home__about-right">
+          <p>If you have a project in mind, check out my work and contact me to work together. Best of luck!</p>
+          <a href="#contact" class="btn btn--ghost">Contact me <i class="ri-arrow-right-line"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ ABOUT ME & EDUCATION ═══════════════ -->
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section__title">About <span>Me</span></h2>
+        
+        <div class="about__grid">
+          <div class="about__info">
+            <p class="about__bio">
+              I am a results-driven <strong>AI Developer & Machine Learning Engineer</strong> with hands-on experience in building intelligent systems, ranging from computer vision models to full-stack applications. Over the years, I've developed a strong foundation in deep learning, neural networks, and natural language processing.
+            </p>
+            <p class="about__bio">
+              My goal is to bridge the gap between complex AI research and intuitive, high-performance web solutions. I'm always eager to learn new technologies and apply them to solve real-world problems.
+            </p>
+            <div class="about__buttons">
+              <a href="#contact" class="btn btn--nav">Hire Me</a>
+              <a href="https://github.com/mohsin99dev" target="_blank" class="btn btn--ghost"><i class="ri-github-line"></i> GitHub Profile</a>
+            </div>
+          </div>
+
+          <!-- Education Timeline -->
+          <div class="about__edu">
+            <h3 class="about__subtitle"><i class="ri-book-open-line"></i> Education</h3>
+            <div class="timeline">
+              <div class="timeline__item">
+                <div class="timeline__circle"></div>
+                <span class="timeline__date">2021 – 2026</span>
+                <h4 class="timeline__title">Bachelors of Computer Science</h4>
+                <p class="timeline__subtitle">PMAS Arid Agriculture University</p>
+                <p class="timeline__desc">Specialized in Artificial Intelligence, Machine Learning, Artificial Neural Networks & Deep Learning.</p>
+              </div>
+              
+              <div class="timeline__item">
+                <div class="timeline__circle"></div>
+                <span class="timeline__date">2019 – 2021</span>
+                <h4 class="timeline__title">FSC (Pre-Engineering)</h4>
+                <p class="timeline__subtitle">F.G Degree College Wah Cantt</p>
+                <p class="timeline__desc">Focused on C++ Fundamentals and Operating System basics.</p>
+              </div>
+
+              <div class="timeline__item">
+                <div class="timeline__circle"></div>
+                <span class="timeline__date">2017 – 2019</span>
+                <h4 class="timeline__title">Matriculation (Science)</h4>
+                <p class="timeline__subtitle">Sir Syed Campus II Wah Cantt</p>
+                <p class="timeline__desc">Core studies in Biology, Mathematics, Physics, and Chemistry.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ WORKS ═══════════════ -->
+    <section class="works section" id="works">
+      <div class="container">
+        <h2 class="section__title">My <span>Works</span></h2>
+
+        <!-- Experience -->
+        <div class="exp-row">
+          <div class="exp-card">
+            <span class="exp-card__period">Jan 2025 – Mar 2025</span>
+            <h3 class="exp-card__role">AI Developer Intern</h3>
+            <p class="exp-card__company">Robex.AI · Remote</p>
+            <ul>
+              <li>Built AI-powered chatbot to automate responses</li>
+              <li>Implemented YOLOv8 real-time object detection</li>
+              <li>AI-based background removal workflows</li>
+            </ul>
+          </div>
+          <div class="exp-card">
+            <span class="exp-card__period">Oct 2024 – Jan 2025</span>
+            <h3 class="exp-card__role">AI/ML Intern</h3>
+            <p class="exp-card__company">Ksoft · Islamabad</p>
+            <ul>
+              <li>P2P LAN system with TCP/UDP sockets</li>
+              <li>YOLO-based license plate detection</li>
+              <li>ML recommendation system (Flask + PostgreSQL)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Projects Swiper -->
+        <div class="swiper works__swiper">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="work-card">
+                <div class="work-card__top">
+                  <div class="work-card__icon"><i class="ri-shield-check-line"></i></div>
+                  <div class="work-card__links">
+                    <a href="#" class="work-card__link"><i class="ri-eye-line"></i></a>
+                    <a href="https://github.com/mohsin99dev" target="_blank" class="work-card__link"><i class="ri-github-line"></i></a>
+                  </div>
+                </div>
+                <div class="work-card__tags"><span>Next.js</span><span>Python</span><span>ViT</span><span>Django</span></div>
+                <h3>Deep Media Inspection (DMI)</h3>
+                <p>Full-stack deepfake detection achieving 94% accuracy using Vision Transformers with Grad-CAM explainability.</p>
+                <div class="work-card__footer"><span>Accuracy</span><strong>94%</strong></div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="work-card">
+                <div class="work-card__top">
+                  <div class="work-card__icon"><i class="ri-robot-line"></i></div>
+                  <div class="work-card__links">
+                    <a href="#" class="work-card__link"><i class="ri-eye-line"></i></a>
+                    <a href="https://github.com/mohsin99dev" target="_blank" class="work-card__link"><i class="ri-github-line"></i></a>
+                  </div>
+                </div>
+                <div class="work-card__tags"><span>Python</span><span>Flask</span><span>NLP</span></div>
+                <h3>NLP-based Virtual Assistant</h3>
+                <p>Flask app with PDF upload, sentiment analysis, translation, summarization, and chatbot interface.</p>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="work-card">
+                <div class="work-card__top">
+                  <div class="work-card__icon"><i class="ri-camera-lens-line"></i></div>
+                  <div class="work-card__links">
+                    <a href="#" class="work-card__link"><i class="ri-eye-line"></i></a>
+                    <a href="https://github.com/mohsin99dev" target="_blank" class="work-card__link"><i class="ri-github-line"></i></a>
+                  </div>
+                </div>
+                <div class="work-card__tags"><span>React</span><span>YOLOv8</span><span>VGG16</span></div>
+                <h3>CV Image Recognition System</h3>
+                <p>React-Python app with MobileNetV2, VGG16 and YOLOv8 for real-time multi-task image recognition.</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ SERVICES ═══════════════ -->
+    <section class="services section" id="services">
+      <div class="container">
+        <h2 class="section__title">My <span>Services</span></h2>
+
+        <div class="accordion" id="accordion">
+
+          <div class="accordion__item active">
+            <div class="accordion__header">
+              <div class="accordion__icon"><i class="ri-brain-line"></i></div>
+              <span class="accordion__title">AI / Machine Learning</span>
+              <i class="ri-arrow-up-s-line accordion__arrow"></i>
+            </div>
+            <div class="accordion__body">
+              <p>Building intelligent ML models, training deep neural networks, and deploying end-to-end AI solutions for real-world applications.</p>
+              <div class="accordion__tags">
+                <span>Model Training</span><span>Fine-tuning</span><span>Neural Networks</span><span>Deployment</span><span>Hugging Face</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <div class="accordion__header">
+              <div class="accordion__icon"><i class="ri-eye-line"></i></div>
+              <span class="accordion__title">Computer Vision</span>
+              <i class="ri-arrow-down-s-line accordion__arrow"></i>
+            </div>
+            <div class="accordion__body">
+              <p>Object detection, image classification, deepfake detection, and real-time visual AI systems using YOLO, ViT, and CNN architectures.</p>
+              <div class="accordion__tags">
+                <span>YOLOv8</span><span>Object Detection</span><span>Classification</span><span>Grad-CAM</span><span>OpenCV</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <div class="accordion__header">
+              <div class="accordion__icon"><i class="ri-code-s-slash-line"></i></div>
+              <span class="accordion__title">Full-Stack Development</span>
+              <i class="ri-arrow-down-s-line accordion__arrow"></i>
+            </div>
+            <div class="accordion__body">
+              <p>End-to-end web applications with Next.js / React frontends and Django / Flask backends, integrating AI capabilities seamlessly.</p>
+              <div class="accordion__tags">
+                <span>Next.js</span><span>React</span><span>Django</span><span>Flask</span><span>REST API</span><span>PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <div class="accordion__header">
+              <div class="accordion__icon"><i class="ri-bar-chart-box-line"></i></div>
+              <span class="accordion__title">Data Analysis</span>
+              <i class="ri-arrow-down-s-line accordion__arrow"></i>
+            </div>
+            <div class="accordion__body">
+              <p>Analyzing complex datasets, building visualizations, and deriving actionable insights using Python's data science ecosystem.</p>
+              <div class="accordion__tags">
+                <span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>Data Cleaning</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ SKILLS ═══════════════ -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <h2 class="section__title">My <span>Skills</span></h2>
+        <p class="section__desc">Skills I've learned and developed over the years by studying, focusing, and being consistent in what I love most.</p>
+
+        <div class="skill-cats">
+
+          <div class="skill-cat">
+            <div class="skill-cat__label">
+              <i class="ri-brain-line"></i>
+              <h3>AI / ML</h3>
+            </div>
+            <div class="skill-cat__icons">
+              <div class="skill-icon"><img src="assets/img/Python.png" alt="Python"/><span>Python</span></div>
+              <div class="skill-icon"><img src="assets/img/Tensorflow_logo.svg-removebg-preview.png" alt="TensorFlow"/><span>TensorFlow</span></div>
+              <div class="skill-icon"><img src="assets/img/pytorch-removebg-preview.png" alt="PyTorch"/><span>PyTorch</span></div>
+              <div class="skill-icon"><img src="assets/img/numpy-logo-png_seeklogo-398690.png" alt="NumPy"/><span>NumPy</span></div>
+              <div class="skill-icon"><img src="assets/img/pandas.png" alt="Pandas"/><span>Pandas</span></div>
+              <div class="skill-icon"><img src="assets/img/C++%20(CPlusPlus).svg" alt="C++"/><span>C++</span></div>
+              <div class="skill-icon">🤗<span>Hugging Face</span></div>
+            </div>
+          </div>
+
+          <div class="skill-cat">
+            <div class="skill-cat__label">
+              <i class="ri-server-line"></i>
+              <h3>Backend</h3>
+            </div>
+            <div class="skill-cat__icons">
+              <div class="skill-icon"><img src="assets/img/django-icon.svg" alt="Django"/><span>Django</span></div>
+              <div class="skill-icon"><img src="assets/img/Flask.svg" alt="Flask"/><span>Flask</span></div>
+              <div class="skill-icon"><img src="assets/img/PostgresSQL.svg" alt="PostgreSQL"/><span>PostgreSQL</span></div>
+              <div class="skill-icon"><img src="assets/img/Node.js.svg" alt="Node.js"/><span>Node.js</span></div>
+            </div>
+          </div>
+
+          <div class="skill-cat">
+            <div class="skill-cat__label">
+              <i class="ri-layout-line"></i>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-cat__icons">
+              <div class="skill-icon"><img src="assets/img/React.svg" alt="React"/><span>React</span></div>
+              <div class="skill-icon"><img src="assets/img/Next.js.svg" alt="Next.js"/><span>Next.js</span></div>
+              <div class="skill-icon"><img src="assets/img/JavaScript.svg" alt="JS"/><span>JavaScript</span></div>
+              <div class="skill-icon"><img src="assets/img/HTML5.svg" alt="HTML"/><span>HTML/CSS</span></div>
+            </div>
+          </div>
+
+          <div class="skill-cat">
+            <div class="skill-cat__label">
+              <i class="ri-tools-line"></i>
+              <h3>Tools</h3>
+            </div>
+            <div class="skill-cat__icons">
+              <div class="skill-icon"><img src="assets/img/Git.svg" alt="Git"/><span>Git</span></div>
+              <div class="skill-icon"><img src="assets/img/GitHub.svg"/><span>GitHub</span></div>
+              <div class="skill-icon"><img src="assets/img/Docker.svg" alt="Docker"/><span>Docker</span></div>
+              <div class="skill-icon"><img src="assets/img/Vercel.svg" alt="Vercel"/><span>C++</span></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Certifications -->
+        <div class="certs">
+          <h3 class="certs__title"><i class="ri-medal-line"></i> Certifications</h3>
+          <div class="certs__grid">
+            <div class="cert-card">
+              <i class="ri-award-line"></i>
+              <div>
+                <h4>Python for Data Science</h4>
+                <p>IBM / CognitiveClass.ai</p>
+              </div>
+              <a href="#" class="cert-card__link"><i class="ri-external-link-line"></i></a>
+            </div>
+            <div class="cert-card">
+              <i class="ri-award-line"></i>
+              <div>
+                <h4>Python 101 for Data Science</h4>
+                <p>IBM / CognitiveClass.ai</p>
+              </div>
+              <a href="#" class="cert-card__link"><i class="ri-external-link-line"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════ CONTACT ═══════════════ -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2 class="section__title">Contact <span>Me</span></h2>
+
+        <div class="contact__grid">
+
+          <!-- Form -->
+          <form class="contact__form" id="contact-form">
+            <input  type="text"  name="user_name"  placeholder="Name"    required class="contact__input"/>
+            <input  type="email" name="user_email" placeholder="Email"   required class="contact__input"/>
+            <textarea            name="message"    placeholder="Message" required class="contact__input contact__textarea"></textarea>
+            <button type="submit" class="btn btn--send" id="submit-btn">
+              <span id="btn-text">Send Message</span>
+              <i class="ri-arrow-right-line" id="btn-icon"></i>
+            </button>
+            <p class="form__status" id="form-status"></p>
+          </form>
+
+          <!-- Info -->
+          <div class="contact__info">
+            <a href="mailto:mohsin99.dev@gmail.com" class="contact__info-card">
+              <div class="contact__info-left">
+                <i class="ri-mail-line"></i>
+                <div>
+                  <span>Email</span>
+                  <p>mohsin99.dev@gmail.com</p>
+                </div>
+              </div>
+              <i class="ri-arrow-right-up-line"></i>
+            </a>
+            <a href="tel:+923189321053" class="contact__info-card">
+              <div class="contact__info-left">
+                <i class="ri-phone-line"></i>
+                <div>
+                  <span>Phone number</span>
+                  <p>+92 3189321053</p>
+                </div>
+              </div>
+              <i class="ri-arrow-right-up-line"></i>
+            </a>
+            <div class="contact__info-card">
+              <div class="contact__info-left">
+                <i class="ri-map-pin-line"></i>
+                <div>
+                  <span>Location</span>
+                  <p>Rawalpindi, Pakistan</p>
+                </div>
+              </div>
+              <i class="ri-arrow-right-up-line"></i>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="footer__logo">Mohsin<span>.</span></a>
+      <p>© 2025 Mohsin Ali. All rights reserved.</p>
+      <div class="footer__social">
+        <a href="https://github.com/mohsin99dev" target="_blank"><i class="ri-github-line"></i></a>
+        <a href="https://linkedin.com/in/Ali"     target="_blank"><i class="ri-linkedin-line"></i></a>
+        <a href="mailto:mohsin99.dev@gmail.com"             ><i class="ri-mail-line"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Up -->
+  <a href="#home" class="scroll-up" id="scroll-up"><i class="ri-arrow-up-line"></i></a>
+
+  <!-- Color Switcher Panel -->
+  <div class="color-switcher" id="color-panel">
+    <button class="color-switcher__btn" id="color-switcher-btn">
+      <i class="ri-settings-3-line"></i>
+    </button>
+    <div class="color-switcher__content">
+      <span class="color-switcher__title">Accent Color</span>
+      <div class="color-switcher__options">
+        <span class="color-opt opt-green" data-color="#3bff6c"></span>
+        <span class="color-opt opt-blue"  data-color="#00d2ff"></span>
+        <span class="color-opt opt-purple" data-color="#b53bff"></span>
+        <span class="color-opt opt-red"    data-color="#ff3b3b"></span>
+        <span class="color-opt opt-orange" data-color="#ff9f3b"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
